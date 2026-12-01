@@ -3,7 +3,7 @@ layout: page
 title: Simulating the performance of a PIN diode using Silvaco.
 description: 
 img: assets/img/pin1.png
-importance: 8
+importance: 18
 category: Research
 ---
 <div style="text-align: justify;

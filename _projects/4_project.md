@@ -3,7 +3,7 @@ layout: page
 title: Designing and creating a signal jammer
 description: 
 img: assets/img/4.png
-importance: 7
+importance: 17
 category: Research
 ---
 

@@ -1,5 +1,5 @@
 ---
-layout: cv_index
+layout: cv
 permalink: /cv/
 title: cv
 nav: true

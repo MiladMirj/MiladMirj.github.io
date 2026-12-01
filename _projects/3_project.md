@@ -3,7 +3,7 @@ layout: page
 title: Creating a portable solar battery charger using AVR
 description: 
 img: assets/img/3.png
-importance: 6
+importance: 16
 category: Research
 ---
 

@@ -3,7 +3,7 @@ layout: page
 title: Persian Text Detection using Wikipedia persian
 description: 
 img: assets/img/train_batch0.jpg
-importance: 2
+importance: 12
 category: Research
 ---
 
