@@ -46,7 +46,7 @@ social: true  # includes social icons at the bottom of the page
 <ul style="text-align: justify;">
     <li><strong>Best paper, Computer Vision group</strong>, XLVI Jornadas de Automática 2025, Cartagena, Spain: <em>Human-Centric Video Summarization via Identity-Aware Tracking</em></li>
     <li><strong>Best seminar</strong>, 5th Student Seminar on Electrical and Computer Engineering Innovation, 2020: <em>Adaptive Block Matching Motion Estimation</em> (<a href="https://www.youtube.com/watch?v=Yb-wSV6zZUM">video in English</a>, <a href="https://www.aparat.com/v/z64ixp7">original in Persian</a>, <a href="https://drive.google.com/file/d/1SrVHs6BWKCrrDdcmgjONGA4RwM1HQ96B/view?usp=sharing">slides</a>)</li>
-    <li>I also explain computer vision methods and applications on my <a href="https://www.youtube.com/channel/UCpEkH_iYp_dKF89eZylT3yA">YouTube channel</a>.</li>
+    <li>I also explain computer vision methods and applications on my <a href="https://www.youtube.com/@ML_LADD">YouTube channel</a>.</li>
 </ul>
 
 
