@@ -2,6 +2,7 @@
 layout: page
 title: "Robust video summarization (SumRob)"
 description: "Context sensitivity analysis and set-consistency training (2026)"
+icon: fa-shield-alt
 category: Research
 importance: 1
 ---

@@ -2,6 +2,7 @@
 layout: page
 title: "Identity-centric video summarization"
 description: "Hierarchical fusion of biometric, appearance, and 3D body features (2025-2026)"
+icon: fa-users
 category: Research
 importance: 2
 ---

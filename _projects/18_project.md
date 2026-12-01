@@ -2,6 +2,7 @@
 layout: page
 title: "Software for video segment annotation and scoring"
 description: "A Streamlit tool for building video-summarization datasets"
+icon: fa-tags
 category: Other
 importance: 4
 ---

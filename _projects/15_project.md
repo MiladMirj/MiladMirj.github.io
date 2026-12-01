@@ -2,6 +2,7 @@
 layout: page
 title: "Graph-based video summarization"
 description: "A two-floor graph neural network with score-guided topological rewiring (2026)"
+icon: fa-project-diagram
 category: Research
 importance: 3
 ---

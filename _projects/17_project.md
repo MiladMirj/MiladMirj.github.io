@@ -2,6 +2,7 @@
 layout: page
 title: "Video tracklet profiler and refinement"
 description: "Improving human tracking in difficult scenarios (2026)"
+icon: fa-bullseye
 category: Research
 importance: 5
 ---

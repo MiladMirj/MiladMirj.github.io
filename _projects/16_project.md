@@ -2,6 +2,7 @@
 layout: page
 title: "DIGEST: deep video analysis platform"
 description: "Configurable intelligence platform for surveillance video (2026-present)"
+icon: fa-video
 category: Research
 importance: 4
 ---
