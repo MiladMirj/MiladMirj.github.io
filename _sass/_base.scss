@@ -1002,8 +1002,17 @@ nav[data-toggle="toc"] {
 .projects {
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
+
+    @media (max-width: 600px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (max-width: 340px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   .grid-sizer {
@@ -1035,6 +1044,10 @@ nav[data-toggle="toc"] {
       flex: 0 0 auto;
       height: 150px;
       overflow: hidden;
+
+      @media (max-width: 600px) {
+        height: 110px;
+      }
 
       img {
         width: 100%;
